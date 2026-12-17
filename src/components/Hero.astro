@@ -1,42 +1,47 @@
 ---
 import type { HeroProps } from "@types";
-import {Image} from "astro:assets";
+import { Image } from "astro:assets";
 type Props = HeroProps;
 
-import { useTranslations } from '../content/ui.ts';
+import { useTranslations } from "../content/ui.ts";
 
-const lang = (Astro.currentLocale || 'en')  as 'en' | 'pl' | 'nl' | 'fr';
+const lang = (Astro.currentLocale || "en") as "en" | "pl" | "nl" | "fr";
 
 const t = useTranslations(lang);
 
 const { name, specialty, summary, siteLogo } = Astro.props;
 ---
 
-<section class="pt-24 md:pt-32 h-[calc(100vh-150px)] mb-5" data-motion="motion-preset-slide-right motion-ease-spring-smooth motion-delay-100" id="hero">
-  <div class="md:mb-4 mb-3">
+<section
+  class="mb-5 h-[calc(100vh-150px)] pt-24 md:pt-32"
+  data-motion="motion-preset-slide-right motion-ease-spring-smooth motion-delay-100"
+  id="hero"
+>
+  <div class="mb-3 md:mb-4">
     <Image
-        src={siteLogo}
-        width="600"
-        height="600"
-        alt="badamczyk logo"
-        priority
+      src={siteLogo}
+      width="600"
+      height="600"
+      alt="badamczyk logo"
+      priority
     />
   </div>
-  <p class="md:mb-4 mb-1 text-base text-white text-[1.1rem] md:text-lg">
+  <p class="mb-1 text-base text-[1.1rem] text-white md:mb-4 md:text-lg">
     {name}
   </p>
   <p
-    class="md:mb-6 mb-3 font-serif text-2xl md:text-4xl leading-11.5 font-bold tracking-tighter text-primary"
+    class="mb-3 font-serif text-2xl leading-11.5 font-bold tracking-tighter text-primary md:mb-6 md:text-4xl"
   >
     {specialty}
   </p>
-  <p class="font-normal mb-6 text-neutral text-xs">
+  <p class="mb-6 text-xs font-normal text-neutral">
     {summary}
   </p>
-  <div class="flex flex-row relative text-neutral text-xs items-center">
-    <p class="inline-flex items-center before:content-[url(/icons/down-button.svg)] before:mr-2 before:inline-flex before:items-center">
-      {t('hero.swipe')}
+  <div class="relative flex flex-row items-center text-xs text-neutral">
+    <p
+      class="inline-flex items-center before:mr-2 before:inline-flex before:items-center before:content-[url(/icons/down-button.svg)]"
+    >
+      {t("hero.swipe")}
     </p>
   </div>
-
 </section>

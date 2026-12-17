@@ -1,6 +1,6 @@
 ---
-import Analytics from '@vercel/analytics/astro'
-import SpeedInsights from "@vercel/speed-insights/astro"
+import Analytics from "@vercel/analytics/astro";
+import SpeedInsights from "@vercel/speed-insights/astro";
 
 import Header from "@components/Header.astro";
 import { Font } from "astro:assets";
@@ -21,11 +21,11 @@ const {
   canonicalURL,
 } = config;
 
-const defaultLang = 'en';
+const defaultLang = "en";
 const supportedLanguages = Object.keys(ALL_CONFIGS);
 
 const baseUrl = canonicalURL || new URL(Astro.url.pathname, Astro.site).href;
-const currentPath = lang === defaultLang ? '' : lang;
+const currentPath = lang === defaultLang ? "" : lang;
 const currentAbsoluteUrl = new URL(currentPath, baseUrl).href;
 const ogImgUrl = new URL(socialImage, baseUrl).href;
 ---
@@ -45,16 +45,26 @@ const ogImgUrl = new URL(socialImage, baseUrl).href;
     <Font cssVariable="--font-inria" preload />
 
     <link rel="canonical" href={currentAbsoluteUrl} />
-    {supportedLanguages.map((l) => (
+    {
+      supportedLanguages.map((l) => (
         <link
-            rel="alternate"
-            hreflang={l}
-            href={new URL(l === defaultLang ? '' : l, baseUrl).href}
+          rel="alternate"
+          hreflang={l}
+          href={new URL(l === defaultLang ? "" : l, baseUrl).href}
         />
-    ))}
-    <link rel="alternate" hreflang="x-default" href={new URL('', baseUrl).href} />
+      ))
+    }
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={new URL("", baseUrl).href}
+    />
 
-    <script is:inline src="https://www.google.com/recaptcha/enterprise.js" async defer></script>
+    <script
+      is:inline
+      src="https://www.google.com/recaptcha/enterprise.js"
+      async
+      defer></script>
     <script src="../scripts/lenis.ts"></script>
 
     <meta property="og:title" content={title} />
@@ -63,44 +73,44 @@ const ogImgUrl = new URL(socialImage, baseUrl).href;
     <meta property="og:image" content={ogImgUrl} />
   </head>
   <body class="bg-black font-sans">
-    <Header siteLogoIcon={siteLogoIcon} navLinks={navLinks}/>
-    <main class="mx-auto max-w-4xl md:px-5 px-8">
+    <Header siteLogoIcon={siteLogoIcon} navLinks={navLinks} />
+    <main class="mx-auto max-w-4xl px-8 md:px-5">
       <slot />
     </main>
-    <Footer author={author} socialLinks={socialLinks}/>
+    <Footer author={author} socialLinks={socialLinks} />
     <script>
       const initScrollMotion = () => {
-        const elements = document.querySelectorAll('[data-motion]');
+        const elements = document.querySelectorAll("[data-motion]");
 
         const observer = new IntersectionObserver(
-            (entries) => {
-              entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                  const el = entry.target;
-                  const motionClasses = el.getAttribute('data-motion');
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const el = entry.target;
+                const motionClasses = el.getAttribute("data-motion");
 
-                  if (motionClasses) {
-                    el.classList.add(...motionClasses.trim().split(/\s+/));
-                  }
-
-                  el.classList.remove('invisible', 'opacity-0');
-                  observer.unobserve(el);
+                if (motionClasses) {
+                  el.classList.add(...motionClasses.trim().split(/\s+/));
                 }
-              });
-            },
-            {
-              threshold: 0.1,
-              rootMargin: '0px 0px -50px 0px',
-            }
+
+                el.classList.remove("invisible", "opacity-0");
+                observer.unobserve(el);
+              }
+            });
+          },
+          {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px",
+          },
         );
 
         elements.forEach((el) => observer.observe(el));
       };
 
       initScrollMotion();
-      document.addEventListener('astro:page-load', initScrollMotion);
+      document.addEventListener("astro:page-load", initScrollMotion);
     </script>
-    <Analytics/>
-    <SpeedInsights/>
+    <Analytics />
+    <SpeedInsights />
   </body>
 </html>

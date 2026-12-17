@@ -32,3 +32,6 @@ jobs:
 
       - name: Run Tests
         run: pnpm test
+
+      - name: Check Formatting
+        run: pnpm format:check
