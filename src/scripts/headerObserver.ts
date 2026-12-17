@@ -80,6 +80,9 @@ document.addEventListener("click", (e: MouseEvent) => {
 
 // Handle header styling & active link detection on scroll
 const onScroll = () => {
+  const hideLogo = window.scrollY < 300;
+  siteLogo?.classList.toggle("opacity-0", hideLogo);
+  siteLogo?.classList.toggle("pointer-events-none", hideLogo);
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
