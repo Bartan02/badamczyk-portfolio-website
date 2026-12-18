@@ -34,11 +34,5 @@
     "tailwindcss-motion": "^1.1.1",
     "vitest": "^5.0.0"
   },
-  "packageManager": "pnpm@12.3.4",
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild",
-      "sharp"
-    ]
-  }
+  "packageManager": "pnpm@12.3.4"
 }
