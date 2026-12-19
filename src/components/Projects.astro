@@ -16,10 +16,7 @@ interface Props {
 const { projects } = Astro.props;
 ---
 
-<Section
-  text={projects.title}
-  id={projects.title}
->
+<Section text={projects.title} id={projects.title}>
   <p class="mb-12 text-base text-neutral">
     {projects.foreword}
   </p>

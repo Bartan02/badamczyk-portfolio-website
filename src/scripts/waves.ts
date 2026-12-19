@@ -225,25 +225,6 @@ function initAetherRibbon(userConfig: Partial<AetherConfig> = {}) {
   });
 
   observer.observe(wrapper);
-
-  document.addEventListener(
-    "astro:before-swap",
-    () => {
-      cancelAnimationFrame(animationFrameId);
-      window.removeEventListener("resize", handleResize);
-      window.removeEventListener(
-        "mousemove",
-        handlePointerMove as EventListener,
-      );
-      window.removeEventListener(
-        "touchmove",
-        handlePointerMove as EventListener,
-      );
-      window.removeEventListener("mouseleave", handlePointerLeave);
-    },
-    { once: true },
-  );
 }
 
 initAetherRibbon();
-document.addEventListener("astro:after-swap", () => initAetherRibbon());
