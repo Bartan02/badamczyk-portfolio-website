@@ -17,8 +17,8 @@ const { projects } = Astro.props;
 ---
 
 <Section
-  text={projects.title as any}
-  href={projects.title == "projects" ? "projects" : ""}
+  text={projects.title}
+  id={projects.title}
 >
   <p class="mb-12 text-base text-neutral">
     {projects.foreword}

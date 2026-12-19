@@ -10,7 +10,7 @@ interface Props {
 const { experience } = Astro.props;
 ---
 
-<Section text="experience" href="experience">
+<Section text="experience" id="experience">
   {
     experience.map(
       ({ company, position, startDate, endDate, department, summary }) => (

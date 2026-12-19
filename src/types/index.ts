@@ -35,7 +35,7 @@ export interface ExperienceProps {
 }
 
 export interface ProjectProps {
-  title: string;
+  title: "projects" | "uniProjects";
   foreword: string;
   projectsList: ProjectPropsList[];
 }

@@ -6,7 +6,7 @@ const lang = (Astro.currentLocale || "en") as "en" | "pl" | "nl" | "fr";
 const t = useTranslations(lang);
 ---
 
-<Section text="contact" href="contact">
+<Section text="contact" id="contact">
   <div class="flex flex-col gap-12 text-neutral md:gap-8">
     <p class="text-base text-neutral">
       {t("contact.foreword")}

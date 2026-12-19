@@ -3,10 +3,10 @@ import { useTranslations } from "../content/ui.ts";
 
 interface Props {
   text: Parameters<typeof t>[0];
-  href: string;
+  id: string;
 }
 
-const { text, href } = Astro.props;
+const { text, id } = Astro.props;
 
 const lang = (Astro.currentLocale || "en") as "en" | "pl" | "nl" | "fr";
 
@@ -14,7 +14,7 @@ const t = useTranslations(lang);
 ---
 
 <section
-  id={href}
+  id={id}
   class="py-12 opacity-0"
   data-motion="motion-preset-expand motion-ease-spring-smooth"
 >
