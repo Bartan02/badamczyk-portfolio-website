@@ -1,4 +1,11 @@
 import type { SiteContent } from "@types";
+import ahPrices from "../assets/projects/ahprijzenvergelijker.webp";
+import portfolio from "../assets/projects/portfoliowebsite.webp";
+import prv from "../assets/projects/prv.webp";
+import dnd from "../assets/projects/dnd.webp";
+import stepup from "../assets/projects/stepup.webp";
+import jrcz from "../assets/projects/jrcz.webp";
+import oopgame from "../assets/projects/oopgame.webp";
 
 export const SITE_CONTENT: Record<string, SiteContent> = {
   en: {
@@ -59,7 +66,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
           name: "AH Prijzenvergelijker",
           summary:
             "A web application that compares grocery prices between the Dutch and Belgian Albert Heijn supermarkets. It provides mainly border residents, commuters, and expats with spotting cross-border price differences and finding the best deals on identical products.",
-          image: "/projects/ahprijzenvergelijker.webp",
+          image: ahPrices,
           notYetReleased: true,
         },
         {
@@ -67,7 +74,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
           summary:
             "A personal portfolio website built to showcase my software engineering projects, practical experience, and technical skill set. Designed with a responsive, modern interface to provide visitors with a clear overview of my work and background.",
           linkSource: "https://github.com/Bartan02/bartan02.github.io",
-          image: "/projects/portfoliowebsite.webp",
+          image: portfolio,
         },
       ],
     },
@@ -82,7 +89,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
             "A web-based application that makes complex traffic priority data easier to understand. It helps road authorities explore and replay priority request scenarios, gain insight into what happens at intersections, and better explain or diagnose situations where things do not go as expected.",
           linkPost:
             "https://www.linkedin.com/feed/update/urn:li:activity:7419366654423289857/",
-          image: "/projects/prv.webp",
+          image: prv,
         },
         {
           name: "DnD Character Sheet Generator",
@@ -90,26 +97,26 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
             "A full-stack application built in Go that simplifies character creation and management for Dungeons & Dragons 5e under the SRD 5.1 ruleset. Featuring both a web interface and a CLI, it uses a domain-driven architecture to handle character generation, core rule mechanics, gear loadouts, and spellcasting progression.",
           linkSource:
             "https://github.com/Bartan02/Dungeons-Dragons-5e-character-sheet-generator",
-          image: "/projects/dnd.webp",
+          image: dnd,
         },
         {
           name: "StepUp!",
           summary:
             "An application that connects people through sports. It tracks your performance during activity and it also allows you to meet/chat with other sport colleagues.",
           linkSource: "https://github.com/Bartan02/positive-health-int-team-2",
-          image: "/projects/stepup.webp",
+          image: stepup,
         },
         {
           name: "JRCZ Temperature Monitoring Application",
           summary:
             "An application that provides with clear visualization of temperature room records inside Joint Research Center Zeeland building and thus helps monitor past temperatures in order to analyze and reduce energy waste.",
-          image: "/projects/jrcz.webp",
+          image: jrcz,
         },
         {
           name: "OOP Educational Game",
           summary:
             "An educational game for kids, aged around 8-10, about identity theft issue and preventing from it.",
-          image: "/projects/oopgame.webp",
+          image: oopgame,
         },
       ],
     },
@@ -120,7 +127,6 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
         "This curiosity naturally shapes my work philosophy, which is built on clarity, thoroughness, and a deep respect for the end user’s experience. Instead of adding complexity for the sake of it, my goal is always to deliver clean, reliable, and well-structured software that genuinely addresses user needs. I place strong emphasis on thoughtful design, maintainable code, and adapting smoothly to new tools and environments. Within any team setting, I strive to be a reliable and supportive contributor through strong organizational discipline, transparent communication, and a constructive outlook. A commitment to long-term sustainability and open feedback loops drives every stage of my development process, ensuring that each solution is both durable and built with purpose.",
         "Outside of development, I find inspiration in staying active and exploring the world around me. I love traveling to new places, experiencing different cultures, and discovering music that fuels focus and creative energy. Whether it is engaging in sports, learning new languages, or discussing business ideas and future technologies, I believe a curious, well-rounded lifestyle directly feeds back into my work",
       ],
-      image: "/bartoszadamczyk.webp",
     },
   },
   fr: {
@@ -181,7 +187,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
           name: "AH Prijzenvergelijker",
           summary:
             "Une application web qui compare les prix des produits d'épicerie entre les supermarchés Albert Heijn néerlandais et belges. Elle permet principalement aux frontaliers, aux navetteurs et aux expatriés de repérer les écarts de prix transfrontaliers et de trouver les meilleures offres sur des produits identiques.",
-          image: "/projects/ahprijzenvergelijker.webp",
+          image: ahPrices,
           notYetReleased: true,
         },
         {
@@ -189,7 +195,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
           summary:
             "Un site portfolio personnel conçu pour présenter mes projets d'ingénierie logicielle, mon expérience pratique et mes compétences techniques. Doté d'une interface moderne et responsive, il offre aux visiteurs un aperçu clair de mon parcours et de mes réalisations.",
           linkSource: "https://github.com/Bartan02/bartan02.github.io",
-          image: "/projects/portfoliowebsite.webp",
+          image: portfolio,
         },
       ],
     },
@@ -204,7 +210,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
             "Une application web qui facilite la compréhension des données complexes de priorité de trafic. Elle aide les autorités routières à explorer et à rejouer des scénarios de demande de priorité, à mieux comprendre ce qui se passe aux intersections, et à mieux expliquer ou diagnostiquer les situations où les choses ne se passent pas comme prévu.",
           linkPost:
             "https://www.linkedin.com/feed/update/urn:li:activity:7419366654423289857/",
-          image: "/projects/prv.webp",
+          image: prv,
         },
         {
           name: "Générateur de fiches de personnage D&D",
@@ -212,26 +218,26 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
             "Une application full-stack développée en Go qui simplifie la création et la gestion de personnages pour Dungeons & Dragons 5e selon les règles du SRD 5.1. Dotée d'une interface web et d'une CLI, elle s'appuie sur une architecture orientée domaine (DDD) pour gérer la génération de personnages, les mécaniques de règles de base, l'équipement et la progression des sorts.",
           linkSource:
             "https://github.com/Bartan02/Dungeons-Dragons-5e-character-sheet-generator",
-          image: "/projects/dnd.webp",
+          image: dnd,
         },
         {
           name: "StepUp!",
           summary:
             "Une application qui met les gens en contact par le biais du sport. Il suit vos performances pendant l'activité et vous permet également de rencontrer d'autres collègues sportifs ou de discuter avec eux.",
           linkSource: "https://github.com/Bartan02/positive-health-int-team-2",
-          image: "/projects/stepup.webp",
+          image: stepup,
         },
         {
           name: "Application de surveillance de la température JRCZ",
           summary:
             "Une application qui permet de visualiser clairement les relevés de température dans les pièces du bâtiment du Joint Research Center Zeeland et ainsi de surveiller les températures passées afin d'analyser et de réduire les gaspillages d'énergie.",
-          image: "/projects/jrcz.webp",
+          image: jrcz,
         },
         {
           name: "Jeu éducatif sur la POO",
           summary:
             "Un jeu éducatif pour les enfants, âgés de 8 à 10 ans, sur le thème de l'usurpation d'identité et de sa prévention.",
-          image: "/projects/oopgame.webp",
+          image: oopgame,
         },
       ],
     },
@@ -241,7 +247,6 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
         "Cette curiosité façonne naturellement ma philosophie de travail, fondée sur la clarté, la rigueur et le respect de l'expérience utilisateur. Plutôt que de complexifier inutilement, je cherche toujours à concevoir des logiciels propres, fiables et bien structurés qui répondent à de véritables besoins. J'accorde une importance primordiale à une conception soignée, à un code maintenable et à une intégration fluide des nouveaux outils et environnements. Au sein d'une équipe, je veille à être un collaborateur fiable et constructif grâce à une solide discipline organisationnelle, une communication transparente et un état d'esprit positif. La recherche de durabilité et des retours réguliers guident chaque étape de mon processus de développement, garantissant des solutions pérennes et pertinentes.",
         "En dehors du code, je puise mon inspiration dans l'activité physique et la découverte du monde. J'aime voyager, explorer de nouvelles cultures et écouter des musiques qui stimulent ma concentration et ma créativité. Qu'il s'agisse de faire du sport, d'apprendre des langues ou d'échanger sur des idées d'entreprises et les technologies d'avenir, je suis convaincu qu'un mode de vie curieux et équilibré enrichit directement mon travail — en gardant mon regard frais, pragmatique et ouvert à de nouvelles perspectives.",
       ],
-      image: "/bartoszadamczyk.webp",
     },
   },
   nl: {
@@ -302,7 +307,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
           name: "AH Prijzenvergelijker",
           summary:
             "Een webapplicatie die supermarktprijzen vergelijkt tussen de Nederlandse en Belgische Albert Heijn. Het helpt vooral grensregiobewoners, forenzen en expats bij het in kaart brengen van grensoverschrijdende prijsverschillen en het vinden van de beste deals voor identieke producten.",
-          image: "/projects/ahprijzenvergelijker.webp",
+          image: ahPrices,
           notYetReleased: true,
         },
         {
@@ -310,7 +315,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
           summary:
             "Een persoonlijke portfoliowebsite gebouwd om mijn software engineering-projecten, praktijkervaring en technische vaardigheden te presenteren. Ontworpen met een responsieve, moderne interface om bezoekers een helder overzicht te bieden van mijn werk en achtergrond.",
           linkSource: "https://github.com/Bartan02/bartan02.github.io",
-          image: "/projects/portfoliowebsite.webp",
+          image: portfolio,
         },
       ],
     },
@@ -325,7 +330,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
             "Een webgebaseerde applicatie die complexe verkeersprioriteitsgegevens gemakkelijker te begrijpen maakt. Het helpt wegautoriteiten om prioriteitsaanvraagscenario's te verkennen en opnieuw af te spelen, inzicht te krijgen in wat er bij kruispunten gebeurt, en situaties beter uit te leggen of te diagnosticeren wanneer dingen niet gaan zoals verwacht.",
           linkPost:
             "https://www.linkedin.com/feed/update/urn:li:activity:7419366654423289857/",
-          image: "/projects/prv.webp",
+          image: prv,
         },
         {
           name: "DnD Character Sheet Generator",
@@ -333,26 +338,26 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
             "Een full-stack applicatie gebouwd in Go die het aanmaken en beheren van personages voor Dungeons & Dragons 5e volgens de SRD 5.1-regels vereenvoudigt. Voorzien van zowel een webinterface als een CLI, maakt het gebruik van een domain-driven architectuur voor personagegeneratie, spelregels, uitrusting en spreukprogressie.",
           linkSource:
             "https://github.com/Bartan02/Dungeons-Dragons-5e-character-sheet-generator",
-          image: "/projects/dnd.webp",
+          image: dnd,
         },
         {
           name: "StepUp!",
           summary:
             "Een applicatie die mensen verbindt door middel van sport. Het houdt je prestaties tijdens de activiteit bij en stelt je ook in staat om andere sportcollega's te ontmoeten/chatten.",
           linkSource: "https://github.com/Bartan02/positive-health-int-team-2",
-          image: "/projects/stepup.webp",
+          image: stepup,
         },
         {
           name: "JRCZ Temperature Monitoring Applicatie",
           summary:
             "Een applicatie die een duidelijke visualisatie biedt van de temperatuur in het gebouw van het Joint Research Center Zeeland en zo helpt bij het monitoren van temperaturen uit het verleden om energieverspilling te analyseren en te verminderen.",
-          image: "/projects/jrcz.webp",
+          image: jrcz,
         },
         {
           name: "OOP educatief spel",
           summary:
             "Een educatief spel voor kinderen van ongeveer 8-10 jaar over identiteitsdiefstal en het voorkomen daarvan.",
-          image: "/projects/oopgame.webp",
+          image: oopgame,
         },
       ],
     },
@@ -362,7 +367,6 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
         "Deze nieuwsgierigheid vormt de basis van mijn werkfilosofie, die rust op helderheid, grondigheid en respect voor de gebruikerservaring. In plaats van onnodige complexiteit toe te voegen, streef ik altijd naar schone, betrouwbare en goed gestructureerde software die daadwerkelijk inspeelt op de behoeften van de eindgebruiker. Ik hecht veel waarde aan een doordacht design, onderhoudbare code en het soepel adopteren van nieuwe tools en werkomgevingen. Binnen een team ben ik een betrouwbare en ondersteunende schakel dankzij sterke organisatorische discipline, open communicatie en een constructieve instelling. Duurzaamheid op lange termijn en continue feedbackloops staan centraal in elke fase van mijn ontwikkelproces, waardoor oplossingen toekomstbestendig en doelgericht blijven.",
         "Buiten development haal ik inspiratie uit een actieve levensstijl en het ontdekken van de wereld om me heen. Ik reis graag naar nieuwe plekken, leer over verschillende culturen en luister naar muziek die focus en creativiteit stimuleert. Of het nu gaat om sporten, nieuwe talen leren of sparren over innovatieve businessideeën en toekomstige technologieën: ik geloof dat een veelzijdige en nieuwsgierige levenshouding direct bijdraagt aan mijn werk, doordat het mijn perspectief fris, nuchter en open houdt voor nieuwe kansen.",
       ],
-      image: "/bartoszadamczyk.webp",
     },
   },
   pl: {
@@ -423,7 +427,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
           name: "AH Prijzenvergelijker",
           summary:
             "Aplikacja internetowa porównująca ceny artykułów spożywczych między holenderskimi a belgijskimi supermarketami Albert Heijn. Ułatwia mieszkańcom terenów przygranicznych, osobom dojeżdżającym do pracy oraz ekspatom wyłapywanie różnic cenowych i znajdowanie najlepszych ofert na identyczne produkty.",
-          image: "/projects/ahprijzenvergelijker.webp",
+          image: ahPrices,
           notYetReleased: true,
         },
         {
@@ -431,7 +435,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
           summary:
             "Osobista strona portfolio stworzona w celu zaprezentowania moich projektów inżynierskich, doświadczenia praktycznego oraz umiejętności technicznych. Zaprojektowana z responsywnym, nowoczesnym interfejsem, aby zapewnić odwiedzającym przejrzysty wgląd w mój profil i zrealizowane prace.",
           linkSource: "https://github.com/Bartan02/bartan02.github.io",
-          image: "/projects/portfoliowebsite.webp",
+          image: portfolio,
         },
       ],
     },
@@ -446,7 +450,7 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
             "Aplikacja internetowa, która ułatwia zrozumienie skomplikowanych danych dotyczących priorytetów ruchu drogowego. Pomaga władzom drogowym eksplorować i odtwarzać scenariusze żądań priorytetowych, uzyskać wgląd w to, co dzieje się na skrzyżowaniach, oraz lepiej wyjaśniać lub diagnozować sytuacje, w których rzeczy nie przebiegają zgodnie z oczekiwaniami.",
           linkPost:
             "https://www.linkedin.com/feed/update/urn:li:activity:7419366654423289857/",
-          image: "/projects/prv.webp",
+          image: prv,
         },
         {
           name: "DnD Character Sheet Generator",
@@ -454,26 +458,26 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
             "Aplikacja full-stack napisana w języku Go, ułatwiająca tworzenie i zarządzanie postaciami w Dungeons & Dragons 5e w oparciu o zestaw zasad SRD 5.1. Wyposażona w interfejs webowy oraz CLI, wykorzystuje architekturę Domain-Driven Design do generowania postaci, obsługi mechaniki reguł, ekwipunku oraz progresji zaklęć.",
           linkSource:
             "https://github.com/Bartan02/Dungeons-Dragons-5e-character-sheet-generator",
-          image: "/projects/dnd.webp",
+          image: dnd,
         },
         {
           name: "StepUp!",
           summary:
             "Aplikacja, która łączy ludzi poprzez sport - śledzi wydajność podczas aktywności, a także pozwala spotkać się/porozmawiać z innymi sportowcami.",
           linkSource: "https://github.com/Bartan02/positive-health-int-team-2",
-          image: "/projects/stepup.webp",
+          image: stepup,
         },
         {
           name: "Aplikacja do monitorowania temperatury JRCZ",
           summary:
             "Aplikacja, która zapewnia przejrzystą wizualizację zapisów temperatur w pomieszczeniach budynku Joint Research Center Zeeland, a tym samym pomaga monitorować przeszłe temperatury w celu analizy i zmniejszenia strat energii.",
-          image: "/projects/jrcz.webp",
+          image: jrcz,
         },
         {
           name: "Gra edukacyjna OOP",
           summary:
             "Gra edukacyjna dla dzieci w wieku około 8-10 lat dotycząca tematu kradzieży tożsamości i jej zapobieganiu.",
-          image: "/projects/oopgame.webp",
+          image: oopgame,
         },
       ],
     },
@@ -483,7 +487,6 @@ export const SITE_CONTENT: Record<string, SiteContent> = {
         "Ta ciekawość naturalnie kształtuje moją filozofię pracy, opartą na przejrzystości, dokładności i szacunku dla doświadczenia użytkownika końcowego. Zamiast dodawać zbędną złożoność, zawsze dążę do dostarczania czystego, niezawodnego i dobrze ustrukturyzowanego oprogramowania, które odpowiada na realne potrzeby. Kładę duży nacisk na przemyślany design, łatwy w utrzymaniu kod oraz płynną adaptację do nowych narzędzi i środowisk. W zespole staram się być niezawodnym i pomocnym partnerem, stawiając na dyscyplinę organizacyjną, transparentną komunikację i konstruktywne podejście. Dbałość o długofalową jakość oraz otwartość na bieżący feedback wyznaczają kierunek na każdym etapie mojej pracy, gwarantując tworzenie trwałych i celowych rozwiązań.",
         "Poza programowaniem czerpię inspirację z aktywnego trybu życia i poznawania świata. Uwielbiam podróże, odkrywanie nowych kultur oraz muzykę, która sprzyja skupieniu i kreatywności. Niezależnie od tego, czy uprawiam sport, uczę się języków obcych, czy dyskutuję o pomysłach biznesowych i technologiach przyszłości, wierzę, że wszechstronny styl życia bezpośrednio przekłada się na moją pracę — pozwalając zachować świeże spojrzenie, pragmatyzm i otwartość na nowe możliwości.",
       ],
-      image: "/bartoszadamczyk.webp",
     },
   },
 };

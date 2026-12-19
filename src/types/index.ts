@@ -1,3 +1,5 @@
+import type { ImageMetadata } from "astro";
+
 export interface SiteConfig extends HeaderProps {
   title: string;
   description: string;
@@ -43,7 +45,7 @@ export interface ProjectProps {
 export interface ProjectPropsList {
   name: string;
   summary: string;
-  image: string;
+  image: ImageMetadata;
   linkPost?: string;
   linkPreview?: string;
   linkSource?: string;
@@ -52,7 +54,6 @@ export interface ProjectPropsList {
 
 export interface AboutProps {
   description: string[];
-  image: string;
 }
 
 export interface HeaderProps {
