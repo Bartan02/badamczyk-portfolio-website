@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://badamczyk.eu/sitemap-index.xml

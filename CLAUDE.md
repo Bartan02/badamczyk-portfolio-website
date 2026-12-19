@@ -11,12 +11,14 @@ pnpm dev                            # localhost:4321
 pnpm build                          # astro check && astro build
 pnpm test                           # vitest run
 pnpm vitest run path/to/x.test.ts   # single file
+pnpm format                         # prettier --write src
+pnpm format:check                   # prettier --check src (also run in CI)
 ```
 
 ## Workflow
 
 - Branches: `dev` → PR to `test` → `main`.
-- `test.yml` runs `astro check` and tests on `test`. `prod.yml` deploys `main` to Vercel with no tests.
+- `test.yml` runs `astro check`, `pnpm format:check` and tests on `test`. `prod.yml` deploys `main` to Vercel with no tests.
 - Env vars (`PUBLIC_RECAPTCHA_*`, `PUBLIC_EMAILJS_*`) are declared in `src/env.d.ts` and set in a local `.env`.
 
 ## Architecture
