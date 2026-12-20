@@ -27,31 +27,29 @@ const currentConfig = SITE_CONFIG[currentLang];
     id="lang-menu"
     class="absolute top-12 right-0 hidden min-w-38 flex-col gap-1 rounded-xl border border-neutral/40 bg-black p-2 text-neutral"
   >
-    {
-      Object.keys(SITE_CONFIG).map((langCode) => {
-        const languageData = SITE_CONFIG[langCode];
-        const targetUrl = langCode === "en" ? "/" : `/${langCode}/`;
-        const isActive = langCode === currentLang;
+    {Object.keys(SITE_CONFIG).map((langCode) => {
+      const languageData = SITE_CONFIG[langCode];
+      const targetUrl = langCode === "en" ? "/" : `/${langCode}/`;
+      const isActive = langCode === currentLang;
 
-        return (
-          <li>
-            <a
-              href={targetUrl}
-              class={`items-left flex gap-2 rounded px-3 py-2 text-sm font-medium transition-colors hover:bg-neutral/10 hover:text-white ${
-                isActive ? "text-primary" : ""
-              }`}
-            >
-              <img
-                src={languageData.langFlag}
-                alt={`${languageData.langLabel} flag`}
-                class="object-cover"
-              />
-              <span>{languageData.langLabel}</span>
-            </a>
-          </li>
-        );
-      })
-    }
+      return (
+        <li>
+          <a
+            href={targetUrl}
+            class={`items-left flex gap-2 rounded px-3 py-2 text-sm font-medium transition-colors hover:bg-neutral/10 hover:text-white ${
+              isActive ? "text-primary" : ""
+            }`}
+          >
+            <img
+              src={languageData.langFlag}
+              alt={`${languageData.langLabel} flag`}
+              class="object-cover"
+            />
+            <span>{languageData.langLabel}</span>
+          </a>
+        </li>
+      );
+    })}
   </ul>
   <script src="../scripts/languageSwitcher.ts"></script>
 </div>

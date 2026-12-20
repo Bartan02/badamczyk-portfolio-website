@@ -45,15 +45,13 @@ const ogImgUrl = new URL(socialImage, baseUrl).href;
     <Font cssVariable="--font-inria" preload />
 
     <link rel="canonical" href={currentAbsoluteUrl} />
-    {
-      supportedLanguages.map((l) => (
-        <link
-          rel="alternate"
-          hreflang={l}
-          href={new URL(l === defaultLang ? "" : l, baseUrl).href}
-        />
-      ))
-    }
+    {supportedLanguages.map((l) => (
+      <link
+        rel="alternate"
+        hreflang={l}
+        href={new URL(l === defaultLang ? "" : l, baseUrl).href}
+      />
+    ))}
     <link
       rel="alternate"
       hreflang="x-default"

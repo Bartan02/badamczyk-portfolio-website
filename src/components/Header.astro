@@ -44,24 +44,21 @@ const { siteLogoIcon, navLinks } = Astro.props;
     >
       <!-- Navigation links -->
       <ul class="relative gap-2 sm:flex">
-        {
-          navLinks.map((link) => (
-            <li>
-              <a
-                class="nav-item relative block p-2 text-sm font-medium transition-colors duration-300 hover:text-white"
-                href={link.href}
-              >
-                {link.text}
-              </a>
-            </li>
-          ))
-        }
+        {navLinks.map((link) => (
+          <li>
+            <a
+              class="nav-item relative block p-2 text-sm font-medium transition-colors duration-300 hover:text-white"
+              href={link.href}
+            >
+              {link.text}
+            </a>
+          </li>
+        ))}
         <!-- Sliding active indicator line for sections -->
         <div
           id="nav-indicator"
           class="pointer-events-none absolute bottom-0 left-0 hidden h-0.5 bg-primary opacity-0 transition-all duration-300 ease-out sm:block"
-        >
-        </div>
+        ></div>
       </ul>
     </nav>
     <LanguageSwitcher />

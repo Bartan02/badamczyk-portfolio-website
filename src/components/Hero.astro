@@ -29,18 +29,12 @@ const { name, specialty, summary, siteLogo } = Astro.props;
   <p class="mb-1 text-base text-[1.1rem] text-white md:mb-4 md:text-lg">
     {name}
   </p>
-  <p
-    class="mb-3 font-serif text-2xl leading-11.5 font-bold tracking-tighter text-primary md:mb-6 md:text-4xl"
-  >
+  <p class="mb-3 font-serif text-2xl leading-11.5 font-bold tracking-tighter text-primary md:mb-6 md:text-4xl">
     {specialty}
   </p>
-  <p class="mb-6 text-xs font-normal text-neutral">
-    {summary}
-  </p>
+  <p class="mb-6 text-xs font-normal text-neutral">{summary}</p>
   <div class="relative flex flex-row items-center text-xs text-neutral">
-    <p
-      class="inline-flex items-center before:mr-2 before:inline-flex before:items-center before:content-[url(/icons/down-button.svg)]"
-    >
+    <p class="inline-flex items-center before:mr-2 before:inline-flex before:items-center before:content-[url(/icons/down-button.svg)]">
       {t("hero.swipe")}
     </p>
   </div>
