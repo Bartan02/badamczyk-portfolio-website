@@ -13,7 +13,7 @@ import Contact from "@components/Contact.astro";
 import "../styles/global.css";
 
 export function getStaticPaths() {
-  const defaultLang = 'en';
+  const defaultLang = "en";
   const supportedLanguages = Object.keys(SITE_CONFIG);
 
   return supportedLanguages.map((lang) => {
@@ -21,14 +21,13 @@ export function getStaticPaths() {
       params: { lang: lang === defaultLang ? undefined : lang },
       props: {
         config: SITE_CONFIG[lang],
-        content: SITE_CONTENT[lang]
+        content: SITE_CONTENT[lang],
       },
     };
   });
 }
 
 const { config, content } = Astro.props;
-
 ---
 
 <Layout config={config}>

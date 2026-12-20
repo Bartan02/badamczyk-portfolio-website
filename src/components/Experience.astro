@@ -10,9 +10,9 @@ interface Props {
 const { experience } = Astro.props;
 ---
 
-<Section text="experience" href="experience">
-  {
-    experience.map(({ company, position, startDate, endDate, department, summary }) => (
+<Section text="experience" id="experience">
+  {experience.map(
+    ({ company, position, startDate, endDate, department, summary }) => (
       <div class="mb-10">
         <h3 class="mb-1.5 font-serif text-2xl font-semibold text-white">
           {company}
@@ -21,9 +21,7 @@ const { experience } = Astro.props;
           <h4 class="mb-0.5 font-serif text-2xl font-medium text-primary">
             {position}
           </h4>
-          <span class="pb-1 text-sm text-white/70">
-            {department}
-          </span>
+          <span class="pb-1 text-sm text-white/70">{department}</span>
           <span class="pb-0.5 text-sm text-white/70">
             {startDate === endDate ? startDate : `${startDate} — ${endDate}`}
           </span>
@@ -40,6 +38,6 @@ const { experience } = Astro.props;
           <p class="text-base text-neutral">{summary}</p>
         )}
       </div>
-    ))
-  }
+    ),
+  )}
 </Section>
